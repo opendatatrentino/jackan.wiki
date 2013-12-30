@@ -1,6 +1,6 @@
 There are some other Java clients available for CKAN: 
 
-[CKANClient-j](https://github.com/okfn/CKANClient-J), from Open Knowledge Foundation, the authors of CKAN. A fork of it has good functionality coverage but unfortunately CKANClient-J is AGPL v3 licensed. AGPL is viral and imposes even more restrictions than GPL on software that depends upon it, so it can be problematic if you intend to use CKANClient-J in a closed-source commercial application.
+[CKANClient-J](https://github.com/okfn/CKANClient-J), from Open Knowledge Foundation, the authors of CKAN. A fork of it has good functionality coverage but unfortunately CKANClient-J is AGPL v3 licensed. AGPL is viral and imposes even more restrictions than GPL on software that depends upon it, so it can be problematic if you intend to use CKANClient-J in a closed-source commercial application.
 
 [TrCkanClient](https://github.com/opendatatrentino/TrCkanClient), TrentoRise's fork of CKANClient-J. Supports CKAN api 1.8+ and it is intended to work with dati.trentino.it . AGPL v3 licensed.
 
