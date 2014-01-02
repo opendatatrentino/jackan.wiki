@@ -8,4 +8,4 @@ Jackan is a Java client library for CKAN catalogs. The project is in developing 
 * Field names use Java-like camelcase, so to have i.e. _authorEmail_ instead of _author_email_ as found in the REST API.
 * Testing is done with JUnit 
 
-In the wiki you can also find [[some notes about CKAN api | CKAN-API]]. For other Java clients, see [[this page | OtherResources]] 
+In the wiki you can also find [[some notes about CKAN api | CKAN-API]]. For other Java clients, see [[Other resources | OtherResources]] page.
