@@ -1,4 +1,5 @@
 __Jackan__
   * [[Home]]
-  * [[OtherResources]]
+  * [[CKAN API]]
+  * [[Other resources | OtherResources]]
  
