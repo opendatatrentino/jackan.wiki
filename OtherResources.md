@@ -1,8 +1,9 @@
 There are some other Java clients available for CKAN: 
 
-[ckanclient-j](https://github.com/okfn/CKANClient-J) , from Open Knowledge Foundation, the authors of CKAN. AGPL v3 licensed. 
+[CKANClient-J](https://github.com/okfn/CKANClient-J), from Open Knowledge Foundation, the authors of CKAN. A fork of it has good functionality coverage but unfortunately CKANClient-J is AGPL v3 licensed. AGPL is viral and imposes even more restrictions than GPL on software that depends upon it, so it can be problematic if you intend to use CKANClient-J in a closed-source commercial application.
 
-[TrCkanClient](https://github.com/opendatatrentino/TrCkanClient), TrentoRise's fork of CKANClient-J. Supports CKAN api 1.8+ and intended to work with dati.trentino.it AGPL v3 licensed.
+[TrCkanClient](https://github.com/opendatatrentino/TrCkanClient), TrentoRise's fork of CKANClient-J. Supports CKAN api 1.8+ and it is intended to work with dati.trentino.it . AGPL v3 licensed.
 
+[HDN CKAN tools](http://developer.nhs.uk/downloads-data/ckan-tools-and-code/), by UK's Health Developer Network. Sports advanced search functionality and also provides a command line client. On the negative side, it feels overengineered and doesn't support Maven. It's quite strict on input data so can give problems with customized ckan instances (and there are many out there, dati.trentino.it included).
 
 
