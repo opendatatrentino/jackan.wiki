@@ -2,9 +2,13 @@ These are just some random notes about CKAN access.
 
 Since CKAN api can be messy at times, we set up [a comparison table](https://googledrive.com/host/0B3zPB8ad298hTjk4UG1HNlBRYk0/schema_ckan.htm) of fields names as they appear in the API and as they are displayed in dati.trentino.it
 
+[Datasets](CKAN API#datasets)
 
+[Ressources](CKAN API#resources)
 
-### Datasets (and resources)
+_____________________________________________________
+
+### Datasets
 
 package_search returns dataset information plus also resources info. 
 
