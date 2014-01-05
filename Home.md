@@ -3,7 +3,7 @@ Welcome to Jackan wiki!
 Jackan is a Java client library for CKAN catalogs. The project is in developing stage. For a roadmap, see [project issues](https://github.com/opendatatrentino/Jackan/issues). 
 
 * Jackan supports installations of Ckan >= 2.2a
-* For serialization it uses Jackson library  
+* For serialization Jackson library is used
 * Fields known to be possibly _null_ in the CKAN API are marked with JSR-305 _@Nullable_ annotation
 * Field names use Java-like camelcase, so to have i.e. _authorEmail_ instead of _author_email_ as found in the REST API.
 * Testing is done with JUnit 
