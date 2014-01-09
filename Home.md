@@ -21,4 +21,13 @@ mvn integration-test
 
 ```
 
+### Deploying
+
+Snapshot deployment is done on Sonatype: https://oss.sonatype.org/content/repositories/snapshots/eu/trentorise/opendata/Jackan/
+
+```
+    mvn clean deploy
+```
+
+
 
