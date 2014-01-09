@@ -2,11 +2,11 @@ Welcome to Jackan wiki!
 
 Jackan is a Java client library for CKAN catalogs. The project is in developing stage. For a roadmap, see [project issues](https://github.com/opendatatrentino/Jackan/issues). 
 
-[General info](Home#general-information)
+[General info](https://github.com/opendatatrentino/Jackan/wiki/Home#general-information)
 
-[Testing](Home#testing)
+[Testing](https://github.com/opendatatrentino/Jackan/wiki/Home#testing)
 
-[Deploying](Home#deploying)
+[Deploying](https://github.com/opendatatrentino/Jackan/wiki/Home#deploying)
 
 ___________________________
 
