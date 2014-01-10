@@ -37,5 +37,30 @@ Snapshot deployment is done on Sonatype: https://oss.sonatype.org/content/reposi
     mvn clean deploy
 ```
 
+### Usage
 
+#### SNAPSHOTS
 
+WARNING: THIS IS A DEVELOPMENT VERSION THAT CAN CHANGE AT ANY TIME, DO NOT USE IT IN PRODUCTION
+
+To use snapshots version, add this to your pom.xml:
+
+```
+  <repositories>
+    <repository>
+        <id>sonatype-nexus-snapshots</id>
+        <name>project</name>
+        <url>https://oss.sonatype.org/content/repositories/snapshots/</url>            
+    </repository>        
+</repositories>
+```
+
+in the _dependencies_ section, add:
+
+```        
+    <dependency>
+      <groupId>eu.trentorise.opendata</groupId>
+      <artifactId>jackan</artifactId>
+      <version>0.3-SNAPSHOT</version>
+    </dependency>
+```
