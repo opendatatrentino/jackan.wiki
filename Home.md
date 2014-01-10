@@ -24,7 +24,7 @@ In the wiki you can also find [[some notes about CKAN api | CKAN-API]]. For othe
 
 WARNING: THIS IS A DEVELOPMENT VERSION THAT CAN CHANGE AT ANY TIME, DO NOT USE IT IN PRODUCTION
 
-To use snapshots version, add this to your pom.xml:
+To use snapshots version in Maven, add this to your pom.xml:
 
 ```
   <repositories>
@@ -44,6 +44,22 @@ in the _dependencies_ section, add:
       <artifactId>jackan</artifactId>
       <version>0.3-SNAPSHOT</version>
     </dependency>
+```
+
+To get the dataset list of dati.trentino.it:
+
+```
+
+import eu.trentorise.opendata.jackan.JackanException;
+import eu.trentorise.opendata.jackan.ckan.CkanClient;
+
+public class App {
+    public static void main( String[] args )
+    {        
+        CkanClient cc = new CkanClient("http://dati.trentino.it");        
+        System.out.println(cc.getDatasetList());               
+    }
+}
 ```
 
 ### Testing
