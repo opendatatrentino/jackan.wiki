@@ -18,26 +18,6 @@ Jackan supports installations of Ckan >= 2.2a. For serialization Jackson library
 In the wiki you can also find [[some notes about CKAN api | CKAN-API]]. For other Java clients, see [[Other resources | OtherResources]] page.
 
 
-### Testing
-
-There are normal Junit and integration tests. JUnit tests are run during build process while integration tests are run in the proper Maven integration-test phase. Integration tests all have filenames ending with _ITCase.java_
-
-To run the integration tests: 
-
-```
-
-mvn integration-test
-
-```
-
-### Deploying
-
-Snapshot deployment is done on Sonatype: https://oss.sonatype.org/content/repositories/snapshots/eu/trentorise/opendata/Jackan/
-
-```
-    mvn clean deploy
-```
-
 ### Usage
 
 #### SNAPSHOTS
@@ -65,3 +45,24 @@ in the _dependencies_ section, add:
       <version>0.3-SNAPSHOT</version>
     </dependency>
 ```
+
+### Testing
+
+There are normal Junit and integration tests. JUnit tests are run during build process while integration tests are run in the proper Maven integration-test phase. Integration tests all have filenames ending with _ITCase.java_
+
+To run the integration tests: 
+
+```
+
+mvn integration-test
+
+```
+
+### Deploying
+
+Snapshot deployment is done on Sonatype: https://oss.sonatype.org/content/repositories/snapshots/eu/trentorise/opendata/Jackan/
+
+```
+    mvn clean deploy
+```
+
