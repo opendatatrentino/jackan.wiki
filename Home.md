@@ -46,7 +46,7 @@ in the _dependencies_ section, add:
     </dependency>
 ```
 
-To get the dataset list of dati.trentino.it:
+#### Get the dataset list of dati.trentino.it:
 
 ```
 
@@ -62,7 +62,7 @@ public class App {
 }
 ```
 
-to get list of first 10 datasets of dati.trentino.it and print their resources:
+#### Get list of first 10 datasets of dati.trentino.it and print their resources:
 
 ```
 import eu.trentorise.opendata.jackan.ckan.CkanClient;
