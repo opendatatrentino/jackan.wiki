@@ -93,6 +93,42 @@ public class App
     }
 }
 ```
+Should give something like this:
+
+```
+DATASET: abitazioni
+  RESOURCES:
+    abitazioni
+    FORMAT: JSON
+       URL: http://www.statweb.provincia.tn.it/INDICATORISTRUTTURALISubPro/exp.aspx?idind=133&info=d&fmt=json
+    abitazioni
+    FORMAT: CSV
+       URL: http://dati.trentino.it/storage/f/2013-06-16T113651/_lcmGkp.csv
+    numero-di-abitazioni
+    FORMAT: JSON
+       URL: http://www.statweb.provincia.tn.it/INDICATORISTRUTTURALISubPro/exp.aspx?ntab=Sub_Numero_Abitazioni&info=d&fmt=json
+    numero-di-abitazioni
+    FORMAT: CSV
+       URL: http://dati.trentino.it/storage/f/2013-06-16T113652/_yWBmJG.csv
+
+DATASET: abitazioni-occupate
+  RESOURCES:
+    abitazioni-occupate
+    FORMAT: JSON
+       URL: http://www.statweb.provincia.tn.it/INDICATORISTRUTTURALISubPro/exp.aspx?idind=134&info=d&fmt=json
+    abitazioni-occupate
+    FORMAT: CSV
+       URL: http://dati.trentino.it/storage/f/2013-06-16T113653/_iaMMc2.csv
+    numero-di-abitazioni-occupate
+    FORMAT: JSON
+       URL: http://www.statweb.provincia.tn.it/INDICATORISTRUTTURALISubPro/exp.aspx?ntab=Sub_Numero_Abitazioni_Occupate&info=d&fmt=json
+    numero-di-abitazioni-occupate
+    FORMAT: CSV
+       URL: http://dati.trentino.it/storage/f/2013-06-16T113654/__lLACk.csv
+
+...
+
+```
 
 ### Testing
 
