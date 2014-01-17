@@ -62,6 +62,38 @@ public class App {
 }
 ```
 
+to get list of first 10 datasets of dati.trentino.it and print their resources:
+
+```
+import eu.trentorise.opendata.jackan.ckan.CkanClient;
+import eu.trentorise.opendata.jackan.ckan.CkanDataset;
+import eu.trentorise.opendata.jackan.ckan.CkanResource;
+import java.util.List;
+
+public class App 
+{
+    public static void main( String[] args )
+    {
+        
+        CkanClient cc = new CkanClient("http://dati.trentino.it");
+        
+        List<String> ds = cc.getDatasetList(10, 0);
+        
+        for (String s : ds){
+            System.out.println();
+            System.out.println("DATASET: " + s);
+            CkanDataset d = cc.getDataset(s);            
+            System.out.println("  RESOURCES:");
+            for (CkanResource r : d.getResources()){                
+                System.out.println("    " + r.getName());
+                System.out.println("    FORMAT: " + r.getFormat());
+                System.out.println("       URL: " + r.getUrl());
+            }
+        }
+    }
+}
+```
+
 ### Testing
 
 There are normal Junit and integration tests. JUnit tests are run during build process while integration tests are run in the proper Maven integration-test phase. Integration tests all have filenames ending with _ITCase.java_
