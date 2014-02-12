@@ -47,6 +47,7 @@ in the _dependencies_ section, add:
 ```
 
 #### Get the dataset list of dati.trentino.it:
+Test code can be found in [TestApp.java](https://github.com/opendatatrentino/Jackan/blob/master/src/test/java/eu/trentorise/opendata/jackan/test/ckan/TestApp.java)
 
 ```
 
