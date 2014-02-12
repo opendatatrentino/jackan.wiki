@@ -42,7 +42,7 @@ in the _dependencies_ section, add:
     <dependency>
       <groupId>eu.trentorise.opendata</groupId>
       <artifactId>jackan</artifactId>
-      <version>0.3-SNAPSHOT</version>
+      <version>0.3.0-SNAPSHOT</version>
     </dependency>
 ```
 
@@ -96,6 +96,7 @@ public class App
 Should give something like this:
 
 ```
+
 DATASET: abitazioni
   RESOURCES:
     abitazioni
@@ -128,6 +129,47 @@ DATASET: abitazioni-occupate
 
 ...
 
+```
+
+#### Search datasets filtering by tags and groups:
+
+```
+import eu.trentorise.opendata.jackan.ckan.CkanClient;
+import eu.trentorise.opendata.jackan.ckan.CkanDataset;
+import eu.trentorise.opendata.jackan.ckan.CkanQuery;
+
+public class TestApp 
+{
+          
+    public static void main( String[] args )
+    {
+        CkanQuery query = CkanQuery.filter().byTagNames("settori economici", "agricoltura").byGroupNames("conoscenza");
+        
+        List<CkanDataset> filteredDatasets = cc.searchDatasets(query, 10, 0).getResults();
+        
+        for (CkanDataset d : filteredDatasets){
+            System.out.println();
+            System.out.println("DATASET: " + d.getName());           
+        } 
+    }
+}
+```
+
+Should give something like this:
+
+```
+
+DATASET: produzione-di-mele
+
+DATASET: produzione-di-uva-da-vino
+
+DATASET: produzione-lorda-vendibile-frutticoltura
+
+DATASET: produzione-lorda-vendibile-viticoltura
+
+DATASET: produzione-lorda-vendibile-zootecnia
+
+DATASET: produzione-lorda-vendibile-silvicoltura
 ```
 
 ### Testing
