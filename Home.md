@@ -189,11 +189,15 @@ mvn integration-test
 Quick tests that worked in OpenDataRise:
 
 http://dati.comune.matera.it
+
 http://dati.toscana.it
+
 http://data.gov.uk (careful, data.gov.uk resource name is null, they use description field instead O_o)
 
 Failed tests:
+
 http://www.opendata.provincia.roma.it  got org.apache.http.client.HttpResponseException: Bad Request
+
 
 ### Deploying
 
