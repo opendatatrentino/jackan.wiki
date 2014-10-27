@@ -185,6 +185,13 @@ mvn integration-test
 
 ```
 
+In order for the tests that write into catalogs to work you need to:
+
+1) Copy the content of the folder _src\test\resources\conf-template_ into the folder _src\test\resources\conf_
+2) edit the file _jackan-test.properties_ with your catalog credentials
+
+
+
 
 Quick tests that worked in OpenDataRise:
 
