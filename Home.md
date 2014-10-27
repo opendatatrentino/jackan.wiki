@@ -42,7 +42,7 @@ in the _dependencies_ section, add:
     <dependency>
       <groupId>eu.trentorise.opendata</groupId>
       <artifactId>jackan</artifactId>
-      <version>0.3.0-SNAPSHOT</version>
+      <version>0.4.0-SNAPSHOT</version>
     </dependency>
 ```
 
