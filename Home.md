@@ -8,7 +8,7 @@ Jackan is a Java client library for CKAN catalogs. The project is in developing 
 
 [Testing](Home#testing)
 
-[Deploying](Home#deploying)
+[Contributing](Home#contributing)
 ___________________________
 
 ### General information
@@ -206,11 +206,13 @@ Failed tests:
 http://www.opendata.provincia.roma.it  got org.apache.http.client.HttpResponseException: Bad Request
 
 
-### Deploying
+### Contributing
 
+We follow Google's <a href="http://google-styleguide.googlecode.com/svn/trunk/javaguide.html#s5.3-camel-case">naming coding style</a>. When a feature is not satisfactorily covered by vanilla Java 6 we use <a href="https://github.com/google/guava"> Guava library </a>. Code must work in a Java 6 environment.
+ 
+#### Snapshot deployment 
 Snapshot deployment is done on Sonatype: https://oss.sonatype.org/content/repositories/snapshots/eu/trentorise/opendata/jackan/
 
 ```
     mvn clean deploy
 ```
-
