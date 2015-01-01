@@ -23,7 +23,7 @@ There are a few guidelines we follow to develop Jackan:
 
 **logging**: We use native Java logging (JUL), there's no need to have extra dependencies such as SLF4J. 
 
-** Java version**: Code must work in a Java 6 environment.
+**Java version**: Code must work in a Java 6 environment.
  
 #### Maven snapshots
 
