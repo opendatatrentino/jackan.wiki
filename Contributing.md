@@ -1,4 +1,4 @@
-[General Guidelines](Contributing#general-guidelines)
+[Guidelines](Contributing#guidelines)
 
 [Maven snapshots](Contributing#maven-snapshots)
 
@@ -9,7 +9,7 @@
 
 ___________________________
 
-### General guidelines
+### Guidelines
 
 There are a few guidelines we follow to develop Jackan: 
 
