@@ -84,10 +84,15 @@ In order for the tests that write into catalogs to work you need to:
 These are the portals we will consider for testing:
 
 http://dati.trentino.it
+
 http://dati.comune.matera.it
+
 http://dati.toscana.it
+
 http://data.gov.uk (careful, data.gov.uk resource name is null, they use description field instead O_o)
 http://www.opendata.provincia.roma.it  (last time I tried got org.apache.http.client.HttpResponseException: Bad Request)
+
+#### Multilingual portals:
 
 Switzerland has a pilot CKAN portal: 
 
@@ -98,4 +103,9 @@ It's interesting because it has mulitlingual data, for example here you have sam
 <a href="http://www.opendata.admin.ch/fr/dataset/ch-swisstopo-vd-ortschaftenverzeichnis_plz" target="_blank">French</a>
 <a href="http://www.opendata.admin.ch/en/dataset/ch-swisstopo-vd-ortschaftenverzeichnis_plz" target="_blank">English</a>
 <a href="http://www.opendata.admin.ch/it/dataset/ch-swisstopo-vd-ortschaftenverzeichnis_plz" target="_blank">Italian</a>
+
+Multilingual info doesn't seem exposed in the api: (at least <a href="http://www.opendata.admin.ch/api/3/action/package_show?id=ch-swisstopo-vd-ortschaftenverzeichnis_plz" target="_blank">
+Switlerland's 'default'</a> one and <a href="http://www.opendata.admin.ch/en/dataset/ch-swisstopo-vd-ortschaftenverzeichnis_plz" target="_blank"> '/en' </a> one)
+
+Vanilla CKAN has so called <a href="http://docs.ckan.org/en/1117-start-new-test-suite/multilingual.html" target="_blank"> Multilingual extension </a>, but Canadian open data devs say <a href="https://github.com/ckan/ckan/wiki/Multilingual-Datasets,-the-Government-of-Canada-approach" target="_blank">they had to build a new extension </a> from scratch to handle multilinguism properly.
 
