@@ -63,7 +63,7 @@ Snapshot deployment is done on Sonatype: https://oss.sonatype.org/content/reposi
 
 ### Testing
 
-There are normal Junit tests and also integration tests. JUnit tests are run during build process while integration tests are run in the proper Maven integration-test phase. Integration tests all have filenames ending with _ITCase.java_
+There are normal Junit tests and also integration tests. JUnit tests are run during build process while integration tests are run in the proper Maven integration-test phase. Integration tests all have filenames ending with _IT.java_
 
 To run the integration tests: 
 
