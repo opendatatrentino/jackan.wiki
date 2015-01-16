@@ -6,9 +6,9 @@ ___________________________
 
 ### Introduction
 
-Jackan is a Java client library for CKAN catalogs. The project is in developing stage. For a roadmap, see [project issues](https://github.com/opendatatrentino/Jackan/issues). 
+Jackan is a Java client library for [CKAN](http://ckan.org/) catalogs. The project is in developing stage. For a roadmap, see [project issues](https://github.com/opendatatrentino/Jackan/issues). 
 
-Jackan supports installations of Ckan >= 2.2a. Jackan is versioned according to [semantic versioning](http://semver.org/). For serialization Jackson library annotations are used. Field names use Java-like camelcase, so to have i.e. _authorEmail_ instead of author_email as found in the REST API. Fields known to be possibly _null_ in the CKAN API are marked with JSR-305 _@Nullable_ annotation. 
+Jackan supports installations of Ckan >= 2.2a with API v3. Jackan is versioned according to [semantic versioning](http://semver.org/). For serialization Jackson library annotations are used. Field names use Java-like camelcase, so to have i.e. _authorEmail_ instead of author_email as found in the REST API. Fields known to be possibly _null_ in the CKAN API are marked with JSR-305 _@Nullable_ annotation. 
 
 In the wiki you can also find [[some notes about CKAN api | CKAN-API]]. For other Java clients, see [[Other resources | OtherResources]] page. For contributing/testing, see [[Contributing]] page.
 
@@ -16,6 +16,7 @@ In the wiki you can also find [[some notes about CKAN api | CKAN-API]]. For othe
 ### Usage
 
 todo put release maven
+
 
 #### Get the dataset list of dati.trentino.it:
 Test code can be found in [TestApp.java](https://github.com/opendatatrentino/Jackan/blob/master/src/test/java/eu/trentorise/opendata/jackan/test/ckan/TestApp.java)
