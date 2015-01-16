@@ -14,7 +14,9 @@ In the wiki you can also find [[some notes about CKAN api | CKAN-API]]. For othe
 
 #### Compatibility
 
-Jackan supports installations of Ckan >= 2.2a. Although officially the web api version used is always the _v3_, unfortunately Ckan instances behave quite differently from each other according to their software version. So we periodically test Jackan against a list of exisisting catalogs all over the world: the latest integration report can be found [here](http://opendatatrentino.github.io/jackan/reports/latest/). If you want to use Jackan with a catalog listed in the report and some test is reported as failing, [let us know](https://github.com/opendatatrentino/jackan/issues), if the error occurs in several catalogs we might devote some time to fix Jackan.
+**Latest integration report is [here](http://opendatatrentino.github.io/jackan/reports/latest/)**.
+
+Jackan supports installations of Ckan >= 2.2a. Although officially the web api version used is always the _v3_, unfortunately Ckan instances behave quite differently from each other according to their software version. So we periodically test Jackan against a list of exisisting catalogs all over the world. If you want to use Jackan with a catalog listed in the report and some test is reported as failing, [let us know](https://github.com/opendatatrentino/jackan/issues), if the error occurs in several catalogs we might devote some time to fix Jackan.
 
 
 ### Usage examples
@@ -158,7 +160,7 @@ For serialization Jackson library annotations are used. Field names use Java-lik
 If you want to serialize to json a Java object _obj_ fetched by Jackan, you can call 
 
 ```
-String json = CkanClient.getObjectMapperClone().writeValueAsString(obj)
+String json = CkanClient.getObjectMapperClone().writeValueAsString(obj);
 ```
 
 ### Logging
