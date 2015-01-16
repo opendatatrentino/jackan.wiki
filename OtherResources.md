@@ -4,6 +4,6 @@ There are some other Java clients available for CKAN:
 
 [TrCkanClient](https://github.com/opendatatrentino/TrCkanClient), TrentoRise's fork of CKANClient-J. Supports CKAN api 1.8+ and it is intended to work with dati.trentino.it . AGPL v3 licensed.
 
-[HDN CKAN tools](http://developer.nhs.uk/downloads-data/ckan-tools-and-code/), by UK's Health Developer Network. Sports advanced search functionality and also provides a command line client. On the negative side, it feels overengineered and doesn't support Maven. It's quite strict on input data so can give problems with customized ckan instances (and there are many out there, dati.trentino.it included).
+[HDN CKAN tools](http://developer.nhs.uk/downloads-data/ckan-tools-and-code/), by UK's Health Developer Network. Sports advanced search functionality and also provides a command line client. On the negative side, it has a rather complex codebase and doesn't support Maven. It's quite strict on input data so can give problems with customized ckan instances (and there are many out there, dati.trentino.it included). Apache v2.0 licensed.
 
 

@@ -30,7 +30,7 @@ See [this page](http://www.solrtutorial.com/solr-query-syntax.html) for further 
 
 Applying both 'secondo' generic text search and looking for 'Bacini' in maintainer field:
 
-Note there are no Italian fields as they are all present in extras, with other "super extras" fields such as id, package_id, revision_id... 
+Note there are no Italian fields as they are all present in extras. Extras here have the expected key/value fields PLUS other useless fields such as such as id, package_id, revision_id... 
 
 http://dati.trentino.it/api/3/action/dataset_search?q=secondo&fq=maintainer:Bacini
 

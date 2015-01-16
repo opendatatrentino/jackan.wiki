@@ -1,0 +1,111 @@
+[Guidelines](Contributing#guidelines)
+
+[Maven snapshots](Contributing#maven-snapshots)
+
+[Testing](Contributing#testing)
+
+[Portals to test](Contributing#portals-to-test)
+
+
+___________________________
+
+### Guidelines
+
+There are a few guidelines we follow to develop Jackan: 
+
+**name casing**: We follow Google's <a href="http://google-styleguide.googlecode.com/svn/trunk/javaguide.html#s5.3-camel-case" target="_blank">naming coding style</a>. 
+
+**libraries**: When a feature is not satisfactorily covered by vanilla Java 6 we use <a href="https://github.com/google/guava" target="_blank"> Guava library </a>. Code must work in a Java 6 environment.
+
+**collections**: For collections we prefer <a href="https://code.google.com/p/guava-libraries/wiki/ImmutableCollectionsExplained" target="_blank"> Guava's immutable collections </a>
+
+**null values**: Null values are generally avoided and empty objects used instead. The few fields that can be null are marked with JSR-305 _@Nullable_ annotation. 
+
+**logging**: We use native Java logging (JUL), there's no need to have extra dependencies such as SLF4J. 
+
+**Java version**: Code must work in a Java 6 environment.
+ 
+#### Maven snapshots
+
+If you want to try out the bleeding edge version and threaten your program stability while doing so, you can try the snapshot builds.
+
+WARNING: THIS IS A DEVELOPMENT VERSION THAT CAN CHANGE AT ANY TIME, DO NOT USE IT IN PRODUCTION
+
+To use snapshots version in Maven, add this to your pom.xml:
+
+```
+  <repositories>
+    <repository>
+        <id>sonatype-nexus-snapshots</id>
+        <name>project</name>
+        <url>https://oss.sonatype.org/content/repositories/snapshots/</url>            
+    </repository>        
+</repositories>
+```
+
+in the _dependencies_ section, add:
+
+```        
+    <dependency>
+      <groupId>eu.trentorise.opendata</groupId>
+      <artifactId>jackan</artifactId>
+      <version>0.4.0-SNAPSHOT</version>
+    </dependency>
+```
+
+
+#### Snapshot deployment 
+Snapshot deployment is done on Sonatype: https://oss.sonatype.org/content/repositories/snapshots/eu/trentorise/opendata/jackan/
+
+```
+    mvn clean deploy
+```
+
+### Testing
+
+There are normal Junit tests and also integration tests. JUnit tests are run during build process while integration tests are run in the proper Maven integration-test phase. Integration tests all have filenames ending with _IT.java_
+
+To run the integration tests: 
+
+```
+
+mvn integration-test
+
+```
+
+In order for the tests that write into catalogs to work you need to:
+
+1. Copy the content of the folder _src\test\resources\conf-template_ into the folder _src\test\resources\conf_
+2. Edit the file _jackan-test.properties_ with your catalog credentials
+
+
+### Portals to test
+
+These are the portals we will consider for testing:
+
+http://dati.trentino.it
+
+http://dati.comune.matera.it
+
+http://dati.toscana.it
+
+http://data.gov.uk (careful, data.gov.uk resource name is null, they use description field instead O_o)
+http://www.opendata.provincia.roma.it  (last time I tried got org.apache.http.client.HttpResponseException: Bad Request)
+
+#### Multilingual portals:
+
+Switzerland has a pilot CKAN portal: 
+
+http://www.opendata.admin.ch
+
+It's interesting because it has mulitlingual data, for example here you have same dataset description in 4 languages (!):
+<a href="http://www.opendata.admin.ch/de/dataset/ch-swisstopo-vd-ortschaftenverzeichnis_plz" target="_blank">German</a>
+<a href="http://www.opendata.admin.ch/fr/dataset/ch-swisstopo-vd-ortschaftenverzeichnis_plz" target="_blank">French</a>
+<a href="http://www.opendata.admin.ch/en/dataset/ch-swisstopo-vd-ortschaftenverzeichnis_plz" target="_blank">English</a>
+<a href="http://www.opendata.admin.ch/it/dataset/ch-swisstopo-vd-ortschaftenverzeichnis_plz" target="_blank">Italian</a>
+
+Multilingual info doesn't seem exposed in the api: (at least <a href="http://www.opendata.admin.ch/api/3/action/package_show?id=ch-swisstopo-vd-ortschaftenverzeichnis_plz" target="_blank">
+Switlerland's 'default'</a> one and <a href="http://www.opendata.admin.ch/en/dataset/ch-swisstopo-vd-ortschaftenverzeichnis_plz" target="_blank"> '/en' </a> one)
+
+Vanilla CKAN has so called <a href="http://docs.ckan.org/en/1117-start-new-test-suite/multilingual.html" target="_blank"> Multilingual extension </a>, but Canadian open data devs say <a href="https://github.com/ckan/ckan/wiki/Multilingual-Datasets,-the-Government-of-Canada-approach" target="_blank">they had to build a new extension </a> from scratch to handle multilinguism properly.
+
