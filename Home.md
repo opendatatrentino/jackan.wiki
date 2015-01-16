@@ -10,7 +10,7 @@ ___________________________
 
 ### Introduction
 
-Jackan is a Java client library for accessing [CKAN](http://ckan.org/) catalogs. The project is in developing stage, For a roadmap, see [project issues](https://github.com/opendatatrentino/Jackan/issues). Jackan is versioned according to [semantic versioning](http://semver.org/).
+Jackan is a Java client library for accessing [CKAN](http://ckan.org/) catalogs. The project is in developing stage, for a roadmap see [project issues](https://github.com/opendatatrentino/Jackan/issues). Jackan is versioned according to [semantic versioning](http://semver.org/).
 
 In the wiki you can also find [[some notes about CKAN api | CKAN-API]]. For other Java clients, see [[Other resources | OtherResources]] page. For contributing/testing, see [[Contributing]] page.
 
@@ -18,14 +18,13 @@ In the wiki you can also find [[some notes about CKAN api | CKAN-API]]. For othe
 
 **Latest integration report is <a href="http://opendatatrentino.github.io/jackan/reports/latest/" target="_blank">here</a>**.
 
-Jackan supports installations of Ckan >= 2.2a. Although officially the web api version used is always the _v3_, unfortunately Ckan instances behave quite differently from each other according to their software version. So we periodically test Jackan against a list of exisisting catalogs all over the world. If you want to use Jackan with a catalog listed in the report and some test is reported as failing, [let us know](https://github.com/opendatatrentino/jackan/issues), if the error occurs in several catalogs we might devote some time to fix Jackan.
+Jackan supports installations of CKAN >= 2.2a. Although officially the web api version used is always the _v3_, unfortunately CKAN instances behave quite differently from each other according to their software version. So we periodically test Jackan against a list of existing catalogs all over the world. If you're experiencing problems with Jackan, [let us know](https://github.com/opendatatrentino/jackan/issues), if the error occurs in several catalogs we might devote some time to fix Jackan.
 
 
 ### Usage examples
 
 todo put release maven
 
-  Fields known to be possibly _null_ in the CKAN API are marked with JSR-305 _@Nullable_ annotation. 
 
 #### Get the dataset list of dati.trentino.it:
 
