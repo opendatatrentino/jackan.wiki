@@ -1,7 +1,9 @@
 [Introduction](Home#introduction)
 
 [Usage examples](Home#usage-examples)
+
 [Serialization](Home#serialization)
+
 [Logging](Home#logging)
 
 ___________________________
@@ -14,7 +16,7 @@ In the wiki you can also find [[some notes about CKAN api | CKAN-API]]. For othe
 
 #### Compatibility
 
-**Latest integration report is [here](http://opendatatrentino.github.io/jackan/reports/latest/)**.
+**Latest integration report is <a href="http://opendatatrentino.github.io/jackan/reports/latest/" target="_blank">here</a>**.
 
 Jackan supports installations of Ckan >= 2.2a. Although officially the web api version used is always the _v3_, unfortunately Ckan instances behave quite differently from each other according to their software version. So we periodically test Jackan against a list of exisisting catalogs all over the world. If you want to use Jackan with a catalog listed in the report and some test is reported as failing, [let us know](https://github.com/opendatatrentino/jackan/issues), if the error occurs in several catalogs we might devote some time to fix Jackan.
 
