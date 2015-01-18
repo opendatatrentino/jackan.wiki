@@ -1,23 +1,33 @@
 [Introduction](Home#introduction)
 
-[Usage](Home#usage)
+[Usage examples](Home#usage-examples)
+
+[Serialization](Home#serialization)
+
+[Logging](Home#logging)
 
 ___________________________
 
 ### Introduction
 
-Jackan is a Java client library for CKAN catalogs. The project is in developing stage. For a roadmap, see [project issues](https://github.com/opendatatrentino/Jackan/issues). 
-
-Jackan supports installations of Ckan >= 2.2a. Jackan is versioned according to [semantic versioning](http://semver.org/). For serialization Jackson library annotations are used. Field names use Java-like camelcase, so to have i.e. _authorEmail_ instead of author_email as found in the REST API. Fields known to be possibly _null_ in the CKAN API are marked with JSR-305 _@Nullable_ annotation. 
+Jackan is a Java client library for accessing [CKAN](http://ckan.org/) catalogs. The project is in developing stage, for a roadmap see [project issues](https://github.com/opendatatrentino/Jackan/issues). Jackan is versioned according to [semantic versioning](http://semver.org/).
 
 In the wiki you can also find [[some notes about CKAN api | CKAN-API]]. For other Java clients, see [[Other resources | OtherResources]] page. For contributing/testing, see [[Contributing]] page.
 
+#### Compatibility
 
-### Usage
+**Latest integration report is <a href="http://opendatatrentino.github.io/jackan/reports/latest/" target="_blank">here</a>**.
+
+Jackan supports installations of CKAN >= 2.2a. Although officially the web api version used is always the _v3_, unfortunately CKAN instances behave quite differently from each other according to their software version. So we periodically test Jackan against a list of existing catalogs all over the world. If you're experiencing problems with Jackan, [let us know](https://github.com/opendatatrentino/jackan/issues), if the error occurs in several catalogs we might devote some time to fix it.
+
+
+### Usage examples
 
 todo put release maven
 
+
 #### Get the dataset list of dati.trentino.it:
+
 Test code can be found in [TestApp.java](https://github.com/opendatatrentino/Jackan/blob/master/src/test/java/eu/trentorise/opendata/jackan/test/ckan/TestApp.java)
 
 ```
@@ -144,6 +154,16 @@ DATASET: produzione-lorda-vendibile-zootecnia
 DATASET: produzione-lorda-vendibile-silvicoltura
 ```
 
-#### Enable logging
+### Serialization
+
+For serialization Jackson library annotations are used. Field names use Java-like camelcase, so to have i.e. _authorEmail_ instead of author_email as found in the REST API.
+
+If you want to serialize to json a Java object _obj_ fetched by Jackan, you can call 
+
+```
+String json = CkanClient.getObjectMapperClone().writeValueAsString(obj);
+```
+
+### Logging
 
 Jackan uses native Java logging system (JUL). If you have an application which uses SLF4J logging system and want to see Jackan logs, you can route logging with <a href="http://mvnrepository.com/artifact/org.slf4j/jul-to-slf4j" target="_blank">JUL to SLF4J bridge</a>, just remember <a href="http://stackoverflow.com/questions/9117030/jul-to-slf4j-bridge" target="_blank"> to programmatically install it first. </a>
