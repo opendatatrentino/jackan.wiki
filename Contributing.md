@@ -92,7 +92,7 @@ Switzerland has a pilot CKAN portal:
 
 http://www.opendata.admin.ch
 
-It's interesting because it has mulitlingual data, for example here you have same dataset description in 4 languages (!):
+It's interesting because it has multilingual data, for example here you have same dataset description in 4 languages (!):
 <a href="http://www.opendata.admin.ch/de/dataset/ch-swisstopo-vd-ortschaftenverzeichnis_plz" target="_blank">German</a>
 <a href="http://www.opendata.admin.ch/fr/dataset/ch-swisstopo-vd-ortschaftenverzeichnis_plz" target="_blank">French</a>
 <a href="http://www.opendata.admin.ch/en/dataset/ch-swisstopo-vd-ortschaftenverzeichnis_plz" target="_blank">English</a>
