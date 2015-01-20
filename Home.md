@@ -10,7 +10,6 @@
 [Serialization](Home#serialization)
 
 [Logging](Home#logging)
-
 ___________________________
 
 ### Introduction
