@@ -1,6 +1,6 @@
 [Introduction](Home#introduction)
 
-[Usage examples](Home#usage-examples)
+[Usage](Home#usage)
 
 [Serialization](Home#serialization)
 
@@ -10,9 +10,9 @@ ___________________________
 
 ### Introduction
 
-Jackan is a Java client library for accessing [CKAN](http://ckan.org/) catalogs. The project is in developing stage, for a roadmap see [project issues](https://github.com/opendatatrentino/Jackan/issues). Jackan is versioned according to [semantic versioning](http://semver.org/).
+Jackan is a Java client library for accessing [CKAN](http://ckan.org/) catalogs. Current release supports reading and searching from CKAN, see [usage section](Home#usage). 
 
-In the wiki you can also find [[some notes about CKAN api | CKAN-API]]. For other Java clients, see [[Other resources | OtherResources]] page. For contributing/testing, see [[Contributing]] page.
+For a roadmap see [project issues](https://github.com/opendatatrentino/Jackan/issues). In the wiki you can also find notes about [[other java clients | OtherResources]]. For contributing/testing, see [[Contributing]] page.
 
 #### Compatibility
 
@@ -21,10 +21,19 @@ In the wiki you can also find [[some notes about CKAN api | CKAN-API]]. For othe
 Jackan supports installations of CKAN >= 2.2a. Although officially the web api version used is always the _v3_, unfortunately CKAN instances behave quite differently from each other according to their software version. So we periodically test Jackan against a list of existing catalogs all over the world. If you're experiencing problems with Jackan, [let us know](https://github.com/opendatatrentino/jackan/issues), if the error occurs in several catalogs we might devote some time to fix it.
 
 
-### Usage examples
+### Usage
 
-todo put release maven
+Jackan is available on Maven Central. To use it, put this in the dependencies section of your _pom.xml_:
 
+```
+<dependency>
+  <groupId>eu.trentorise.opendata</groupId>
+  <artifactId>jackan</artifactId>
+  <version>0.3.1</version>            
+</dependency>
+```
+
+In case updates are available, version numbers will follow [semantic versioning](http://semver.org/) rules.
 
 #### Get the dataset list of dati.trentino.it:
 
@@ -156,7 +165,7 @@ DATASET: produzione-lorda-vendibile-silvicoltura
 
 ### Serialization
 
-For serialization Jackson library annotations are used. Field names use Java-like camelcase, so to have i.e. _authorEmail_ instead of author_email as found in the REST API.
+For serialization Jackson library annotations are used. Notice that although field names of Java objects are camelcase (like _authorEmail_), serialized fields follows CKAN API stlye and use underscores (like author_email).
 
 If you want to serialize to json a Java object _obj_ fetched by Jackan, you can call 
 
@@ -166,4 +175,4 @@ String json = CkanClient.getObjectMapperClone().writeValueAsString(obj);
 
 ### Logging
 
-Jackan uses native Java logging system (JUL). If you have an application which uses SLF4J logging system and want to see Jackan logs, you can route logging with <a href="http://mvnrepository.com/artifact/org.slf4j/jul-to-slf4j" target="_blank">JUL to SLF4J bridge</a>, just remember <a href="http://stackoverflow.com/questions/9117030/jul-to-slf4j-bridge" target="_blank"> to programmatically install it first. </a>
+Jackan uses native Java logging system (JUL). If you also use JUL in your application and want to see Jackan logs, you can take inspiration from [jackan test logging properties](https://github.com/opendatatrentino/jackan/blob/master/src/test/resources/odt.commons.logging.properties).  If you have an application which uses SLF4J logging system, you can route logging with <a href="http://mvnrepository.com/artifact/org.slf4j/jul-to-slf4j" target="_blank">JUL to SLF4J bridge</a>, just remember <a href="http://stackoverflow.com/questions/9117030/jul-to-slf4j-bridge" target="_blank"> to programmatically install it first. </a>

@@ -21,11 +21,12 @@ There are a few guidelines we follow to develop Jackan:
 
 **null values**: Null values are generally avoided and empty objects used instead. The few fields that can be null are marked with JSR-305 _@Nullable_ annotation. 
 
-**logging**: We use native Java logging (JUL), there's no need to have extra dependencies such as SLF4J. 
+**logging**: We use native Java logging (JUL). 
 
 **Java version**: Code must work in a Java 6 environment.
  
-#### Maven snapshots
+
+### Maven snapshots
 
 If you want to try out the bleeding edge version and threaten your program stability while doing so, you can try the snapshot builds.
 
@@ -73,32 +74,25 @@ mvn integration-test
 
 ```
 
-In order for the tests that write into catalogs to work you need to:
+In order to tune logging for your needs and for the tests that write into catalogs to work you need to:
 
-1. Copy the content of the folder _src\test\resources\conf-template_ into the folder _src\test\resources\conf_
-2. Edit the file _jackan-test.properties_ with your catalog credentials
+1. Copy *.properties files of the folder _[src/test/resources](https://github.com/opendatatrentino/jackan/tree/master/src/test/resources)_ into the folder _[conf](https://github.com/opendatatrentino/jackan/tree/master/conf)_ in the root of the project
+2. Edit the file _conf/jackan.test.properties_ with your catalog credentials
 
 
 ### Portals to test
 
-These are the portals we will consider for testing:
+As reference portals we take [dati.trentino.it](http://dati.trentino.it/) and [dati.toscana.it](http://dati.toscana.it/) . All reading tests must pass for these catalogs. For writing tests, we currently only test against dati.trentino.it version. In the future we might set up some travis build that downloads latest ckan and writes into it.
 
-http://dati.trentino.it
+Further portals we will consider for testing are listed in [ckan-instances.txt](https://github.com/opendatatrentino/jackan/blob/master/src/test/resources/ckan-instances.txt) file. There is also available [a complete report](http://opendatatrentino.github.io/jackan/reports/latest/) with test runs for all these catalogs made by [CkanTestReporter app](https://github.com/opendatatrentino/jackan/blob/master/src/test/java/eu/trentorise/opendata/jackan/test/ckan/CkanTestReporter.java).
 
-http://dati.comune.matera.it
-
-http://dati.toscana.it
-
-http://data.gov.uk (careful, data.gov.uk resource name is null, they use description field instead O_o)
-http://www.opendata.provincia.roma.it  (last time I tried got org.apache.http.client.HttpResponseException: Bad Request)
-
-#### Multilingual portals:
+#### Multilingual portals
 
 Switzerland has a pilot CKAN portal: 
 
 http://www.opendata.admin.ch
 
-It's interesting because it has mulitlingual data, for example here you have same dataset description in 4 languages (!):
+It's interesting because it has multilingual data, for example here you have same dataset description in 4 languages (!):
 <a href="http://www.opendata.admin.ch/de/dataset/ch-swisstopo-vd-ortschaftenverzeichnis_plz" target="_blank">German</a>
 <a href="http://www.opendata.admin.ch/fr/dataset/ch-swisstopo-vd-ortschaftenverzeichnis_plz" target="_blank">French</a>
 <a href="http://www.opendata.admin.ch/en/dataset/ch-swisstopo-vd-ortschaftenverzeichnis_plz" target="_blank">English</a>

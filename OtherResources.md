@@ -6,4 +6,4 @@ There are some other Java clients available for CKAN:
 
 [HDN CKAN tools](http://developer.nhs.uk/downloads-data/ckan-tools-and-code/), by UK's Health Developer Network. Sports advanced search functionality and also provides a command line client. On the negative side, it has a rather complex codebase and doesn't support Maven. It's quite strict on input data so can give problems with customized ckan instances (and there are many out there, dati.trentino.it included). Apache v2.0 licensed.
 
-
+[Ckan4J](https://github.com/sciamlab/ckan4j), by Sciamlab. Interesting features include social login, statistics and other data such as translations taken directly by executing SQL queries (todo is it still possible to execute them through webapi?).  Client calls return JSONObject and not proper Java classes (like CkanDataset), though. Distributed with Maven under Apache v2.0 license.
