@@ -1,3 +1,8 @@
+
+<p align="center">
+<img alt="Jackan" src="https://github.com/opendatatrentino/jackan/wiki/img/jackan-logo-200px.png" width="150px">
+</p>
+
 [Introduction](Home#introduction)
 
 [Usage](Home#usage)
