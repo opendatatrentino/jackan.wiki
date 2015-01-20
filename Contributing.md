@@ -77,7 +77,7 @@ mvn integration-test
 In order to tune logging for your needs and for the tests that write into catalogs to work you need to:
 
 1. Copy *.properties files of the folder _[src/test/resources](https://github.com/opendatatrentino/jackan/tree/master/src/test/resources)_ into the folder _[conf](https://github.com/opendatatrentino/jackan/tree/master/conf)_ in the root of the project
-2. Edit the file _conf/jackan-test.properties_ with your catalog credentials
+2. Edit the file _conf/jackan.test.properties_ with your catalog credentials
 
 
 ### Portals to test
