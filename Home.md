@@ -1,6 +1,6 @@
 [Introduction](Home#introduction)
 
-[Usage examples](Home#usage-examples)
+[Usage](Home#usage)
 
 [Serialization](Home#serialization)
 
@@ -10,9 +10,9 @@ ___________________________
 
 ### Introduction
 
-Jackan is a Java client library for accessing [CKAN](http://ckan.org/) catalogs. The project is in developing stage, for a roadmap see [project issues](https://github.com/opendatatrentino/Jackan/issues). Jackan is versioned according to [semantic versioning](http://semver.org/).
+Jackan is a Java client library for accessing [CKAN](http://ckan.org/) catalogs. Current release supports reading and searching from CKAN, see [usage section](Home#usage).
 
-In the wiki you can also find [[some notes about CKAN api | CKAN-API]]. For other Java clients, see [[Other resources | OtherResources]] page. For contributing/testing, see [[Contributing]] page.
+For a roadmap see [project issues](https://github.com/opendatatrentino/Jackan/issues). In the wiki you can also find notes about [[other java clients | OtherResources]]. For contributing/testing, see [[Contributing]] page.
 
 #### Compatibility
 
@@ -21,10 +21,19 @@ In the wiki you can also find [[some notes about CKAN api | CKAN-API]]. For othe
 Jackan supports installations of CKAN >= 2.2a. Although officially the web api version used is always the _v3_, unfortunately CKAN instances behave quite differently from each other according to their software version. So we periodically test Jackan against a list of existing catalogs all over the world. If you're experiencing problems with Jackan, [let us know](https://github.com/opendatatrentino/jackan/issues), if the error occurs in several catalogs we might devote some time to fix it.
 
 
-### Usage examples
+### Usage
 
-todo put release maven
+Jackan is available on Maven Central. To use it, put this in the dependencies section of your _pom.xml_:
 
+```
+<dependency>
+  <groupId>eu.trentorise.opendata</groupId>
+  <artifactId>jackan</artifactId>
+  <version>0.3.1</version>            
+</dependency>
+```
+
+In case updates are available, version numbers will follow [semantic versioning](http://semver.org/) rules.
 
 #### Get the dataset list of dati.trentino.it:
 
