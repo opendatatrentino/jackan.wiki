@@ -10,7 +10,7 @@ ___________________________
 
 ### Introduction
 
-Jackan is a Java client library for accessing [CKAN](http://ckan.org/) catalogs. Current release supports reading and searching from CKAN, see [usage section](Home#usage).
+Jackan is a Java client library for accessing [CKAN](http://ckan.org/) catalogs. Current release supports reading and searching from CKAN, see [usage section](Home#usage). 
 
 For a roadmap see [project issues](https://github.com/opendatatrentino/Jackan/issues). In the wiki you can also find notes about [[other java clients | OtherResources]]. For contributing/testing, see [[Contributing]] page.
 
