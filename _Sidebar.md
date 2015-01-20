@@ -1,7 +1,8 @@
 __Jackan__
   * [[Home]]
-  * [[CKAN API]]
+  * [[Contributing]]
   * [[Other resources | OtherResources]]
   * [[DCAT access of CKAN Repositories]]
-  * [[Contributing]]
+  * [[CKAN API]]
+
  
