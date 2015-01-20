@@ -21,7 +21,7 @@ There are a few guidelines we follow to develop Jackan:
 
 **null values**: Null values are generally avoided and empty objects used instead. The few fields that can be null are marked with JSR-305 _@Nullable_ annotation. 
 
-**logging**: We use native Java logging (JUL), there's no need to have extra dependencies such as SLF4J. 
+**logging**: We use native Java logging (JUL). 
 
 **Java version**: Code must work in a Java 6 environment.
  
