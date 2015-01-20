@@ -82,16 +82,9 @@ In order to tune logging for your needs and for the tests that write into catalo
 
 ### Portals to test
 
-As reference portals we take dati.trentino.it and dati.toscana.it . All reading tests must pass for these catalogs. For writing tests, we currently only test against dati.trentino.it version. In the future we might set up some travis build that downloads latest ckan and writes into it.
+As reference portals we take [dati.trentino.it](http://dati.trentino.it/) and [dati.toscana.it](http://dati.toscana.it/) . All reading tests must pass for these catalogs. For writing tests, we currently only test against dati.trentino.it version. In the future we might set up some travis build that downloads latest ckan and writes into it.
 
-Further portals we will consider for testing:
-
-
-http://dati.comune.matera.it
-
-http://data.gov.uk (careful, data.gov.uk resource name is null, they use description field instead O_o)
-
-http://www.opendata.provincia.roma.it  (last time I tried got org.apache.http.client.HttpResponseException: Bad Request)
+Further portals we will consider for testing are listed in [ckan-instances.txt](https://github.com/opendatatrentino/jackan/blob/master/src/test/resources/ckan-instances.txt) file. There is also available [a complete report](http://opendatatrentino.github.io/jackan/reports/latest/) with test runs for all these catalogs made by [CkanTestReporter app](https://github.com/opendatatrentino/jackan/blob/master/src/test/java/eu/trentorise/opendata/jackan/test/ckan/CkanTestReporter.java).
 
 #### Multilingual portals
 
