@@ -165,7 +165,7 @@ DATASET: produzione-lorda-vendibile-silvicoltura
 
 ### Serialization
 
-For serialization Jackson library annotations are used. Field names use Java-like camelcase, so to have i.e. _authorEmail_ instead of author_email as found in the REST API.
+For serialization Jackson library annotations are used. Notice that although field names of Java objects are camelcase (like _authorEmail_), serialized fields follows CKAN API stlye and use underscores (like author_email).
 
 If you want to serialize to json a Java object _obj_ fetched by Jackan, you can call 
 
