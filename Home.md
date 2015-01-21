@@ -37,7 +37,7 @@ Jackan is available on Maven Central. To use it, put this in the dependencies se
 </dependency>
 ```
 
-In case updates are available, version numbers will follow [semantic versioning](http://semver.org/) rules.
+In case updates are available, version numbers follows [semantic versioning](http://semver.org/) rules.
 
 #### Get the dataset list of dati.trentino.it:
 
