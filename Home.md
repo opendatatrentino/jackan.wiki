@@ -10,11 +10,13 @@
 [Serialization](Home#serialization)
 
 [Logging](Home#logging)
+
 ___________________________
+
 
 ### Introduction
 
-Jackan is a Java client library for accessing [CKAN](http://ckan.org/) catalogs. Current release supports reading and searching from CKAN, see [usage section](Home#usage). 
+Jackan is a Java client library for accessing <a href="http://ckan.org/" target="_blank">CKAN</a> catalogs. Current release supports reading and searching from CKAN, see [usage section](Home#usage). 
 
 For a roadmap see [project issues](https://github.com/opendatatrentino/jackan/issues). In the wiki you can also find notes about [[other java clients | OtherResources]]. For contributing/testing, see [[Contributing]] page.
 
@@ -37,11 +39,11 @@ Jackan is available on Maven Central. To use it, put this in the dependencies se
 </dependency>
 ```
 
-In case updates are available, version numbers follows [semantic versioning](http://semver.org/) rules.
+In case updates are available, version numbers follows <a href="http://semver.org/" target="_blank">semantic versioning</a> rules.
 
 #### Get the dataset list of dati.trentino.it:
 
-Test code can be found in [TestApp.java](https://github.com/opendatatrentino/jackan/blob/master/src/test/java/eu/trentorise/opendata/jackan/test/ckan/TestApp.java)
+Test code can be found in <a href="https://github.com/opendatatrentino/jackan/blob/master/src/test/java/eu/trentorise/opendata/jackan/test/ckan/TestApp.java">TestApp.java</a>
 
 ```
 
