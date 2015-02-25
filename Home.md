@@ -16,7 +16,7 @@ ___________________________
 
 ### Introduction
 
-Jackan is a Java client library for accessing <a href="http://ckan.org/" target="_blank">CKAN</a> catalogs. Current release supports reading and searching from CKAN, see [usage section](Home#usage). 
+Jackan is a Java client library for accessing <a href="http://ckan.org/" target="_blank">CKAN</a> catalogs. Current 0.3.1 release supports reading and searching from CKAN, see [usage section](Home#usage). 
 
 For a roadmap see [project issues](https://github.com/opendatatrentino/jackan/issues). In the wiki you can also find notes about [[other java clients | OtherResources]]. For contributing/testing, see [[Contributing]] page.
 
@@ -32,11 +32,11 @@ Jackan supports installations of CKAN >= 2.2a. Although officially the web api v
 Jackan is available on Maven Central. To use it, put this in the dependencies section of your _pom.xml_:
 
 ```
-<dependency>
-  <groupId>eu.trentorise.opendata</groupId>
-  <artifactId>jackan</artifactId>
-  <version>0.3.1</version>            
-</dependency>
+    <dependency>
+        <groupId>eu.trentorise.opendata</groupId>
+        <artifactId>jackan</artifactId>
+        <version>0.3.1</version>            
+    </dependency>
 ```
 
 In case updates are available, version numbers follows <a href="http://semver.org/" target="_blank">semantic versioning</a> rules.
@@ -47,126 +47,132 @@ Test code can be found in <a href="https://github.com/opendatatrentino/jackan/bl
 
 ```
 
-import eu.trentorise.opendata.jackan.JackanException;
-import eu.trentorise.opendata.jackan.ckan.CkanClient;
+    import eu.trentorise.opendata.jackan.JackanException;
+    import eu.trentorise.opendata.jackan.ckan.CkanClient;
 
-public class App {
-    public static void main( String[] args )
-    {        
-        CkanClient cc = new CkanClient("http://dati.trentino.it");        
-        System.out.println(cc.getDatasetList());               
+    public class App {
+        public static void main( String[] args )
+        {        
+            CkanClient cc = new CkanClient("http://dati.trentino.it");        
+            System.out.println(cc.getDatasetList());               
+        }
     }
-}
+
 ```
 
 #### Get list of first 10 datasets of dati.trentino.it and print their resources:
 
 ```
-import eu.trentorise.opendata.jackan.ckan.CkanClient;
-import eu.trentorise.opendata.jackan.ckan.CkanDataset;
-import eu.trentorise.opendata.jackan.ckan.CkanResource;
-import java.util.List;
 
-public class App 
-{
-    public static void main( String[] args )
+    import eu.trentorise.opendata.jackan.ckan.CkanClient;
+    import eu.trentorise.opendata.jackan.ckan.CkanDataset;
+    import eu.trentorise.opendata.jackan.ckan.CkanResource;
+    import java.util.List;
+
+    public class App 
     {
-        
-        CkanClient cc = new CkanClient("http://dati.trentino.it");
-        
-        List<String> ds = cc.getDatasetList(10, 0);
-        
-        for (String s : ds){
-            System.out.println();
-            System.out.println("DATASET: " + s);
-            CkanDataset d = cc.getDataset(s);            
-            System.out.println("  RESOURCES:");
-            for (CkanResource r : d.getResources()){                
-                System.out.println("    " + r.getName());
-                System.out.println("    FORMAT: " + r.getFormat());
-                System.out.println("       URL: " + r.getUrl());
+        public static void main( String[] args )
+        {
+
+            CkanClient cc = new CkanClient("http://dati.trentino.it");
+
+            List<String> ds = cc.getDatasetList(10, 0);
+
+            for (String s : ds){
+                System.out.println();
+                System.out.println("DATASET: " + s);
+                CkanDataset d = cc.getDataset(s);            
+                System.out.println("  RESOURCES:");
+                for (CkanResource r : d.getResources()){                
+                    System.out.println("    " + r.getName());
+                    System.out.println("    FORMAT: " + r.getFormat());
+                    System.out.println("       URL: " + r.getUrl());
+                }
             }
         }
     }
-}
+
 ```
+
 Should give something like this:
 
 ```
 
-DATASET: abitazioni
-  RESOURCES:
-    abitazioni
-    FORMAT: JSON
-       URL: http://www.statweb.provincia.tn.it/INDICATORISTRUTTURALISubPro/exp.aspx?idind=133&info=d&fmt=json
-    abitazioni
-    FORMAT: CSV
-       URL: http://dati.trentino.it/storage/f/2013-06-16T113651/_lcmGkp.csv
-    numero-di-abitazioni
-    FORMAT: JSON
-       URL: http://www.statweb.provincia.tn.it/INDICATORISTRUTTURALISubPro/exp.aspx?ntab=Sub_Numero_Abitazioni&info=d&fmt=json
-    numero-di-abitazioni
-    FORMAT: CSV
-       URL: http://dati.trentino.it/storage/f/2013-06-16T113652/_yWBmJG.csv
+    DATASET: abitazioni
+      RESOURCES:
+        abitazioni
+        FORMAT: JSON
+           URL: http://www.statweb.provincia.tn.it/INDICATORISTRUTTURALISubPro/exp.aspx?idind=133&info=d&fmt=json
+        abitazioni
+        FORMAT: CSV
+           URL: http://dati.trentino.it/storage/f/2013-06-16T113651/_lcmGkp.csv
+        numero-di-abitazioni
+        FORMAT: JSON
+           URL: http://www.statweb.provincia.tn.it/INDICATORISTRUTTURALISubPro/exp.aspx?ntab=Sub_Numero_Abitazioni&info=d&fmt=json
+        numero-di-abitazioni
+        FORMAT: CSV
+           URL: http://dati.trentino.it/storage/f/2013-06-16T113652/_yWBmJG.csv
 
-DATASET: abitazioni-occupate
-  RESOURCES:
-    abitazioni-occupate
-    FORMAT: JSON
-       URL: http://www.statweb.provincia.tn.it/INDICATORISTRUTTURALISubPro/exp.aspx?idind=134&info=d&fmt=json
-    abitazioni-occupate
-    FORMAT: CSV
-       URL: http://dati.trentino.it/storage/f/2013-06-16T113653/_iaMMc2.csv
-    numero-di-abitazioni-occupate
-    FORMAT: JSON
-       URL: http://www.statweb.provincia.tn.it/INDICATORISTRUTTURALISubPro/exp.aspx?ntab=Sub_Numero_Abitazioni_Occupate&info=d&fmt=json
-    numero-di-abitazioni-occupate
-    FORMAT: CSV
-       URL: http://dati.trentino.it/storage/f/2013-06-16T113654/__lLACk.csv
+    DATASET: abitazioni-occupate
+      RESOURCES:
+        abitazioni-occupate
+        FORMAT: JSON
+           URL: http://www.statweb.provincia.tn.it/INDICATORISTRUTTURALISubPro/exp.aspx?idind=134&info=d&fmt=json
+        abitazioni-occupate
+        FORMAT: CSV
+           URL: http://dati.trentino.it/storage/f/2013-06-16T113653/_iaMMc2.csv
+        numero-di-abitazioni-occupate
+        FORMAT: JSON
+           URL: http://www.statweb.provincia.tn.it/INDICATORISTRUTTURALISubPro/exp.aspx?ntab=Sub_Numero_Abitazioni_Occupate&info=d&fmt=json
+        numero-di-abitazioni-occupate
+        FORMAT: CSV
+           URL: http://dati.trentino.it/storage/f/2013-06-16T113654/__lLACk.csv
 
-...
+    ...
 
 ```
 
 #### Search datasets filtering by tags and groups:
 
-```
-import eu.trentorise.opendata.jackan.ckan.CkanClient;
-import eu.trentorise.opendata.jackan.ckan.CkanDataset;
-import eu.trentorise.opendata.jackan.ckan.CkanQuery;
 
-public class TestApp 
-{
-          
-    public static void main( String[] args )
+```
+
+    import eu.trentorise.opendata.jackan.ckan.CkanClient;
+    import eu.trentorise.opendata.jackan.ckan.CkanDataset;
+    import eu.trentorise.opendata.jackan.ckan.CkanQuery;
+
+    public class TestApp 
     {
-        CkanQuery query = CkanQuery.filter().byTagNames("settori economici", "agricoltura").byGroupNames("conoscenza");
-        
-        List<CkanDataset> filteredDatasets = cc.searchDatasets(query, 10, 0).getResults();
-        
-        for (CkanDataset d : filteredDatasets){
-            System.out.println();
-            System.out.println("DATASET: " + d.getName());           
-        } 
+
+        public static void main( String[] args )
+        {
+            CkanQuery query = CkanQuery.filter().byTagNames("settori economici", "agricoltura").byGroupNames("conoscenza");
+
+            List<CkanDataset> filteredDatasets = cc.searchDatasets(query, 10, 0).getResults();
+
+            for (CkanDataset d : filteredDatasets){
+                System.out.println();
+                System.out.println("DATASET: " + d.getName());           
+            } 
+        }
     }
-}
 ```
 
 Should give something like this:
 
 ```
 
-DATASET: produzione-di-mele
+    DATASET: produzione-di-mele
 
-DATASET: produzione-di-uva-da-vino
+    DATASET: produzione-di-uva-da-vino
 
-DATASET: produzione-lorda-vendibile-frutticoltura
+    DATASET: produzione-lorda-vendibile-frutticoltura
 
-DATASET: produzione-lorda-vendibile-viticoltura
+    DATASET: produzione-lorda-vendibile-viticoltura
 
-DATASET: produzione-lorda-vendibile-zootecnia
+    DATASET: produzione-lorda-vendibile-zootecnia
 
-DATASET: produzione-lorda-vendibile-silvicoltura
+    DATASET: produzione-lorda-vendibile-silvicoltura
 ```
 
 ### Serialization
@@ -176,7 +182,7 @@ For serialization Jackson library annotations are used. Notice that although fie
 If you want to serialize to json a Java object _obj_ fetched by Jackan, you can call 
 
 ```
-String json = CkanClient.getObjectMapperClone().writeValueAsString(obj);
+    String json = CkanClient.getObjectMapperClone().writeValueAsString(obj);
 ```
 
 ### Logging
