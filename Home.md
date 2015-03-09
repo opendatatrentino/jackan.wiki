@@ -1,6 +1,6 @@
 
 <p align="center">
-<img alt="Jackan" src="../blob/master/docs/img/jackan-logo-200px.png" width="150px">
+<img alt="Jackan" src="https://github.com/opendatatrentino/jackan/blob/master/docs/img/jackan-logo-200px.png" width="150px">
 </p>
 
 [Guidelines](Contributing#guidelines)
