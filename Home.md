@@ -3,28 +3,27 @@
 <img alt="Jackan" src="https://github.com/opendatatrentino/jackan/wiki/img/jackan-logo-200px.png" width="150px">
 </p>
 
-[Introduction](Home#introduction)
+[Introduction](#introduction)
 
-[Usage](Home#usage)
+[Usage](#usage)
 
-[Serialization](Home#serialization)
+[Serialization](#serialization)
 
-[Logging](Home#logging)
+[Logging](#logging)
 
 ___________________________
 
-
 ### Introduction
 
-Jackan is a Java client library for accessing <a href="http://ckan.org/" target="_blank">CKAN</a> catalogs. Current 0.3.1 release supports reading and searching from CKAN, see [usage section](Home#usage). 
+Jackan is a Java client library for accessing <a href="http://ckan.org/" target="_blank">CKAN</a> catalogs. Current 0.3.1 release supports reading and searching from CKAN, see [usage section](#usage). 
 
-For a roadmap see [project issues](https://github.com/opendatatrentino/jackan/issues). In the wiki you can also find notes about [[other java clients | OtherResources]]. For contributing/testing, see [[Contributing]] page.
+For a roadmap see [project issues](https://github.com/opendatatrentino/jackan/issues). In the wiki you can also find notes about [[other java clients | OtherResources]]. For contributing/testing, see [[Contributing]] page. 
 
 #### Compatibility
 
 **Latest integration report is <a href="http://opendatatrentino.github.io/jackan/reports/latest/" target="_blank">here</a>**.
 
-Jackan supports installations of CKAN >= 2.2a. Although officially the web api version used is always the _v3_, unfortunately CKAN instances behave quite differently from each other according to their software version. So we periodically test Jackan against a list of existing catalogs all over the world. If you're experiencing problems with Jackan, [let us know](https://github.com/opendatatrentino/jackan/issues), if the error occurs in several catalogs we might devote some time to fix it.
+Jackan supports installations of CKAN ≥ 2.2a. Although officially the web api version used is always the _v3_, unfortunately CKAN instances behave quite differently from each other according to their software version. So we periodically test Jackan against a list of existing catalogs all over the world. If you're experiencing problems with Jackan, [let us know](https://github.com/opendatatrentino/jackan/issues), if the error occurs in several catalogs we might devote some time to fix it.
 
 
 ### Usage
@@ -43,7 +42,7 @@ In case updates are available, version numbers follows <a href="http://semver.or
 
 #### Get the dataset list of dati.trentino.it:
 
-Test code can be found in <a href="https://github.com/opendatatrentino/jackan/blob/master/src/test/java/eu/trentorise/opendata/jackan/test/ckan/TestApp.java">TestApp.java</a>
+Test code can be found in <a href="https://github.com/opendatatrentino/jackan/blob/master/src/test/java/eu/trentorise/opendata/jackan/test/ckan/TestApp.java" target="_blank">TestApp.java</a>
 
 ```
 
