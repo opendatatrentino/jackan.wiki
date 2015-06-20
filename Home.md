@@ -3,13 +3,13 @@
 <img alt="Jackan" src="https://github.com/opendatatrentino/jackan/blob/master/docs/img/jackan-logo-200px.png" width="150px">
 </p>
 
-[Guidelines](Contributing#guidelines)
+[Guidelines](#guidelines)
 
-[Maven snapshots](Contributing#maven-snapshots)
+[Maven snapshots](#maven-snapshots)
 
-[Testing](Contributing#testing)
+[Testing](#testing)
 
-[Portals to test](Contributing#portals-to-test)
+[Portals to test](#portals-to-test)
 
 
 ___________________________
