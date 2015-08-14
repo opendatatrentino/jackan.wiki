@@ -25,6 +25,7 @@ For information about CKAN API and DCAT see the right sidebar.
 
 For contributing to Jackan we follow the same guidelines and procedures described in <a href="https://github.com/opendatatrentino/odt-commons/wiki" target="_blank">odt-commons wiki</a>
 
+In general we don't aim to cover all ckan api, if there are two ways to obtain the same result we just implement one and make sure it works.
 
 ### Maven snapshots
 
@@ -48,7 +49,7 @@ in the _dependencies_ section, add:
     <dependency>
       <groupId>eu.trentorise.opendata</groupId>
       <artifactId>jackan</artifactId>
-      <version>0.4.0-SNAPSHOT</version>
+      <version>0.4.1-SNAPSHOT</version>
     </dependency>
 ```
 
@@ -80,7 +81,7 @@ In order to tune logging for your needs and for the tests that write into catalo
 
 ### Portals to test
 
-As reference portals we take [dati.trentino.it](http://dati.trentino.it/) and [dati.toscana.it](http://dati.toscana.it/) . All reading tests must pass for these catalogs. For writing tests, we currently only test against dati.trentino.it version. In the future we might set up some travis build that downloads latest ckan and writes into it.
+As reference portals we take [dati.trentino.it](http://dati.trentino.it/) and [dati.toscana.it](http://dati.toscana.it/) . All reading tests must pass for these catalogs. For writing tests, we currently only test against dati.trentino.it version. In the future we might set up some travis build that downloads latest ckan and writes into it. Sometimes we also test against latest ckan in [demo.ckan.org](http://demo.ckan.org/user/jackan).
 
 Further portals we will consider for testing are listed in [ckan-instances.txt](https://github.com/opendatatrentino/jackan/blob/master/src/test/resources/ckan-instances.txt) file. There is also available [a complete report](http://opendatatrentino.github.io/jackan/reports/latest/) with test runs for all these catalogs made by [CkanTestReporter app](https://github.com/opendatatrentino/jackan/blob/master/src/test/java/eu/trentorise/opendata/jackan/test/ckan/CkanTestReporter.java).
 
