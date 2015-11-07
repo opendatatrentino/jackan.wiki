@@ -23,7 +23,7 @@ For information about CKAN API and DCAT see the right sidebar.
 
 ### Guidelines
 
-For contributing to Jackan we follow the same guidelines and procedures described in <a href="https://github.com/opendatatrentino/odt-commons/wiki" target="_blank">odt-commons wiki</a>
+For contributing to Jackan we follow the same guidelines and procedures described in <a href="https://github.com/opendatatrentino/tod-commons/wiki" target="_blank">tod-commons wiki</a>
 
 
 ### Maven snapshots
