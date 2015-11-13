@@ -75,15 +75,22 @@ mvn integration-test
 
 In order to tune logging for your needs and for the tests that write into catalogs to work you need to:
 
-1. Copy *.properties files of the folder _[src/test/resources](https://github.com/opendatatrentino/jackan/tree/master/src/test/resources)_ into the folder _[conf](https://github.com/opendatatrentino/jackan/tree/master/conf)_ in the root of the project
-2. Edit the file _conf/jackan.test.properties_ with your catalog credentials
+1. Copy *.properties files of the folder [src/test/resources](https://github.com/opendatatrentino/jackan/tree/master/src/test/resources)_into the folder [conf](https://github.com/opendatatrentino/jackan/tree/master/conf) in the root of the project
+2. Edit the file `conf/jackan.test.properties` with your catalog credentials
 
 
 ### Portals to test
 
 As reference portals we take [dati.trentino.it](http://dati.trentino.it/) and [dati.toscana.it](http://dati.toscana.it/) . All reading tests must pass for these catalogs. For writing tests, we currently only test against dati.trentino.it version. In the future we might set up some travis build that downloads latest ckan and writes into it. Sometimes we also test against latest ckan in [demo.ckan.org](http://demo.ckan.org/user/jackan).
 
-Further portals we will consider for testing are listed in [ckan-instances.txt](https://github.com/opendatatrentino/jackan/blob/master/src/test/resources/ckan-instances.txt) file. There is also available [a complete report](http://opendatatrentino.github.io/jackan/reports/latest/) with test runs for all these catalogs made by [CkanTestReporter app](https://github.com/opendatatrentino/jackan/blob/master/src/test/java/eu/trentorise/opendata/jackan/test/ckan/CkanTestReporter.java).
+Further portals we will consider for testing are listed in [ckan-instances.txt](https://github.com/opendatatrentino/jackan/blob/master/src/test/resources/ckan-instances.txt) file.
+
+There is also available [a complete report](http://opendatatrentino.github.io/jackan/reports/latest/) with test runs for all these catalogs made by [CkanTestReporter app](https://github.com/opendatatrentino/jackan/blob/master/src/test/java/eu/trentorise/opendata/jackan/test/ckan/CkanTestReporter.java). The reporter can be run with command:
+
+```
+ mvn exec:java -Dexec.mainClass="eu.trentorise.opendata.jackan.test.ckan.CkanTestReporter"  -Dexec.classpathScope="test"
+
+```
 
 #### Multilingual portals
 
