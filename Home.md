@@ -18,7 +18,7 @@ ___________________________
 In this wiki we only put information about development of Jackan. For usage information please refer to [the project website](http://opendatatrentino.github.io/jackan)
 
 
-For information about CKAN API and DCAT see the right sidebar.
+For information about CKAN API and DCAT see the right  sidebar.
 
 
 ### Guidelines
