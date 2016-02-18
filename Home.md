@@ -27,7 +27,12 @@ For contributing to Jackan we follow the same guidelines and procedures describe
 
 In general we don't aim to cover all ckan api, if there are two ways to obtain the same result we just implement one and make sure it works.
 
-### Maven snapshots
+### Branches
+
+
+#### Stable branch
+
+Current stable branch is [branch-0.4](https://github.com/opendatatrentino/jackan/tree/branch-0.4), if you wish to contribute or try out latest patches use this branch.
 
 WARNING: THIS IS A DEVELOPMENT VERSION THAT CAN CHANGE AT ANY TIME, DO NOT USE IT IN PRODUCTION
 
@@ -49,12 +54,20 @@ in the _dependencies_ section, add:
     <dependency>
       <groupId>eu.trentorise.opendata</groupId>
       <artifactId>jackan</artifactId>
-      <version>0.4.1-SNAPSHOT</version>
+      <version>0.4.X-SNAPSHOT</version>
     </dependency>
 ```
+where X represent the latest version
+
+#### Unstable branch
+
+Unstable branch (0.5.x series) is in [master](https://github.com/opendatatrentino/)
+
+We don't recommend using it as it has unstable, unreleased dependencies.
 
 
-#### Snapshot deployment 
+#### Snapshot deployment
+
 Snapshot deployment is done on Sonatype: https://oss.sonatype.org/content/repositories/snapshots/eu/trentorise/opendata/jackan/
 
 ```
