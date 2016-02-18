@@ -34,8 +34,6 @@ In general we don't aim to cover all ckan api, if there are two ways to obtain t
 
 Current stable branch is [branch-0.4](https://github.com/opendatatrentino/jackan/tree/branch-0.4), if you wish to contribute or try out latest patches use this branch.
 
-WARNING: THIS IS A DEVELOPMENT VERSION THAT CAN CHANGE AT ANY TIME, DO NOT USE IT IN PRODUCTION
-
 To use snapshots version in Maven, add this to your pom.xml:
 
 ```
@@ -73,6 +71,8 @@ Snapshot deployment is done on Sonatype: https://oss.sonatype.org/content/reposi
 ```
     mvn clean deploy
 ```
+
+
 
 ### Testing
 
