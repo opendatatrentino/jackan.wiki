@@ -29,12 +29,13 @@ In general we don't aim to cover all ckan api, if there are two ways to obtain t
 
 ### Branches
 
+Snapshots in `master` and `branch-0.*` branches are automatically built by Jenkins and deployed to Sonatype. Read further on how to use them.
 
 #### Stable branch
 
 Current stable branch is [branch-0.4](https://github.com/opendatatrentino/jackan/tree/branch-0.4), if you wish to contribute or try out latest patches use this branch.
 
-To use snapshots version in Maven, add this to your pom.xml:
+To use them in Maven, add this to your pom.xml:
 
 ```
   <repositories>
