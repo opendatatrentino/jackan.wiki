@@ -5,7 +5,7 @@
 
 [Guidelines](#guidelines)
 
-[Maven snapshots](#maven-snapshots)
+[Branches](#branches)
 
 [Testing](#testing)
 
