@@ -15,13 +15,12 @@
 ___________________________
 
 
+### Development guidelines
+
 In this wiki we only put information about development of Jackan. For usage information please refer to [the project website](http://opendatatrentino.github.io/jackan)
 
 
 For information about CKAN API and DCAT see the right  sidebar.
-
-
-### Development guidelines
 
 For contributing to Jackan we follow the same guidelines and procedures described in <a href="https://github.com/opendatatrentino/tod-commons/wiki" target="_blank">tod-commons wiki</a>
 
