@@ -3,7 +3,7 @@
 <img alt="Jackan" src="https://github.com/opendatatrentino/jackan/blob/master/docs/img/jackan-logo-200px.png" width="150px">
 </p>
 
-[Guidelines](#guidelines)
+[Development guidelines](#development-guidelines)
 
 [Branches](#branches)
 
@@ -21,7 +21,7 @@ In this wiki we only put information about development of Jackan. For usage info
 For information about CKAN API and DCAT see the right  sidebar.
 
 
-### Guidelines
+### Development guidelines
 
 For contributing to Jackan we follow the same guidelines and procedures described in <a href="https://github.com/opendatatrentino/tod-commons/wiki" target="_blank">tod-commons wiki</a>
 
@@ -33,9 +33,11 @@ Snapshots in `master` and `branch-0.*` branches are automatically built by Jenki
 
 #### Stable branch
 
-Current stable branch is [branch-0.4](https://github.com/opendatatrentino/jackan/tree/branch-0.4), if you wish to contribute or try out latest patches use this branch.
+Current stable branch is [branch-0.4](https://github.com/opendatatrentino/jackan/tree/branch-0.4), if you wish to try out latest patches or contribute use this branch.
 
-To use them in Maven, add this to your pom.xml:
+##### Using latest stable branch
+
+To use latest snapshot jars in Maven, add this to your `pom.xml`:
 
 ```
   <repositories>
@@ -47,7 +49,7 @@ To use them in Maven, add this to your pom.xml:
 </repositories>
 ```
 
-in the _dependencies_ section, add:
+in the `dependencies` section, add:
 
 ```        
     <dependency>
@@ -56,7 +58,39 @@ in the _dependencies_ section, add:
       <version>0.4.X-SNAPSHOT</version>
     </dependency>
 ```
-where X represent the latest version
+where `X` represent the latest version
+
+
+##### Contributing to stable branch
+
+
+1. Fork the repo in github website
+
+2. Clone your fork on your machine
+```
+git clone https://github.com/YOUR_USERNAME/jackan.git
+```
+
+3. Checkout the stable [branch-0.4](https://github.com/opendatatrentino/jackan/tree/branch-0.4):
+```
+git checkout branch-0.4
+```
+
+4. Create a local branch for your new feature / bugfix :
+```
+git checkout -b my-new-feature
+```
+
+5. Work on the branch and commit locally
+
+6. Push to your Github repo:
+```
+git push origin my-new-feature
+```
+
+Now you can open a pull request from branch `my-new-feature` to [branch-0.4](https://github.com/opendatatrentino/jackan/tree/branch-0.4) in Jackan original repo and wait for review!
+
+
 
 #### Unstable branch
 
