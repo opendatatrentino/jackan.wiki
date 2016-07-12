@@ -128,7 +128,7 @@ In order to tune logging for your needs and for the tests that write into catalo
 
 ### Portals to test
 
-As reference portals we take [dati.trentino.it](http://dati.trentino.it/) and [dati.toscana.it](http://dati.toscana.it/) . All reading tests must pass for these catalogs. For writing tests, we currently only test against dati.trentino.it version. In the future we might set up some travis build that downloads latest ckan and writes into it. Sometimes we also test against latest ckan in [demo.ckan.org](http://demo.ckan.org/user/jackan).
+As reference portals we take [dati.trentino.it](http://dati.trentino.it/) and [dati.toscana.it](http://dati.toscana.it/) . All reading tests must pass for these catalogs. For writing tests, we currently test against [demo.ckan.org](http://demo.ckan.org/user/jackan) and dati.trentino.it versions. In the future we might set up some travis build that downloads latest ckan and writes into it.
 
 Further portals we will consider for testing are listed in [ckan-instances.txt](https://github.com/opendatatrentino/jackan/blob/master/src/test/resources/ckan-instances.txt) file.
 
@@ -138,6 +138,57 @@ There is also available [a complete report](http://opendatatrentino.github.io/ja
  mvn exec:java -Dexec.mainClass="eu.trentorise.opendata.jackan.test.ckan.CkanTestReporter"  -Dexec.classpathScope="test"
 
 ```
+
+#### demo.ckan.org
+
+As a rule of thumb, we keep <a href="http://demo.ckan.org" target="_blank">demo.ckan.org</a> as a reference and make sure most writing tests pass. Because of authorization restrictions, not all of them can pass, though.
+
+As of July 12th 2016:
+
+Restrictions in place:
+
+- you can't create vocabularies - this also makes creating tags problematic
+
+
+Status:
+( for current one see <a href="http://demo.ckan.org/api/3/action/help_show?name=status_show"> http://demo.ckan.org/api/3/action/help_show?name=status_show </a>  )
+
+```
+ckan_version: "2.5.2",
+site_url: "http://demo.ckan.org",
+site_description: "",
+site_title: "CKAN Demo",
+error_emails_to: null,
+locale_default: "en",
+extensions: [
+    "image_view",
+    "text_view",
+    "recline_view",
+    "datastore",
+    "datapusher",
+    "sentry",
+    "s3filestore",
+    "envvars",
+    "stats",
+    "resource_proxy",
+    "pdf_view",
+    "spatial_metadata",
+    "spatial_query",
+    "geojson_view",
+    "geo_view",
+    "disqus",
+    "apihelper",
+    "recline_map_view",
+    "recline_graph_view",
+    "recline_grid_view",
+    "dcat",
+    "demo"
+]
+```
+
+
+
+
 
 #### Multilingual portals
 
