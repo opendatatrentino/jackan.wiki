@@ -147,8 +147,8 @@ As of July 12th 2016:
 
 Restrictions in place:
 
-- you can't create vocabularies - this also makes creating tags problematic
-
+- can't create vocabularies - this also makes creating tags problematic
+- can't create users
 
 Status:
 ( for current one see <a href="http://demo.ckan.org/api/3/action/help_show?name=status_show"> http://demo.ckan.org/api/3/action/help_show?name=status_show </a>  )
